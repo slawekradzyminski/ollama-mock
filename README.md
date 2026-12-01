@@ -1,5 +1,8 @@
 # Ollama Mock
 
+> [!IMPORTANT]
+> **Migrated to Rust.** Since 30 November 2026 [Awesome LocalStack](https://github.com/slawekradzyminski/awesome-localstack) runs the Rust port [ollama-mock-rs](https://github.com/slawekradzyminski/ollama-mock-rs) (image `slawekradzyminski/ollama-mock-rs`) instead of this service. This Java repository is no longer developed; 1.0.13 is its last release.
+
 Lightweight Spring Boot service that emulates the Ollama HTTP API for local development. It exposes `/api/generate`, `/api/chat`, `/api/chat/tools`, `/api/chat/tools/definitions`, `/api/version`, etc., and uses deterministic JSON scenarios so frontend and backend teams can run the stack without pulling a real Ollama/Qwen container. The default model is `qwen3.5:2b` unless `OLLAMA_MOCK_MODEL` overrides it.
 
 ## Endpoints & Behavior
